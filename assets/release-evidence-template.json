@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "candidateVersion": "1.0.0",
+  "changeType": "feature",
+  "commitSha": "<40-hex-head-sha>",
+  "riskSignals": [],
+  "participants": {
+    "engineers": ["eng-1", "eng-2"],
+    "architects": ["arch-1", "arch-2"]
+  },
+  "findings": {
+    "P0": [],
+    "P1": []
+  },
+  "scorecard": {
+    "business-understanding": 85,
+    "project-lifecycle-boundary": 80,
+    "directory-design": 80,
+    "architecture-design": 85,
+    "code-design": 85,
+    "encapsulation-and-reuse": 80,
+    "security-and-reliability": 85,
+    "skill-quality-and-evolution": 80,
+    "gate-efficiency-and-usability": 80
+  },
+  "evidence": {
+    "scope-boundary": "docs/ai/release-evidence/scope.md",
+    "business-contract": "docs/ai/release-evidence/contract.md",
+    "directory-and-architecture-review": "docs/ai/release-evidence/arch.md",
+    "implementation-verification": "reports/aicg/latest-complete.json",
+    "targeted-negative-probes": "docs/ai/release-evidence/probes.json",
+    "canonical-reuse-review": "docs/ai/release-evidence/reuse.md",
+    "capability-evolution-review": "docs/ai/release-evidence/skills.md",
+    "governance-gate": "reports/aicg/latest-check.json",
+    "package-smoke": "docs/ai/release-evidence/smoke.log",
+    "rollback-plan": "docs/ai/release-evidence/rollback.md"
+  }
+}

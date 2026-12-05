@@ -1,0 +1,39 @@
+{
+  "name": "release-acceptance",
+  "version": "0.1.0",
+  "description": "An Agent Skill for risk-tiered release acceptance, signal escalation, and independent verification gates.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yumarea/release-acceptance.git"
+  },
+  "homepage": "https://github.com/yumarea/release-acceptance#readme",
+  "bugs": {
+    "url": "https://github.com/yumarea/release-acceptance/issues"
+  },
+  "keywords": [
+    "agent-skills",
+    "release-acceptance",
+    "risk-management",
+    "release-engineering",
+    "codex",
+    "claude-code",
+    "cursor"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "SKILL.md",
+    "assets/release-evidence-template.json",
+    "assets/release-policy.json",
+    "references/aicg.md",
+    "references/workflow.md"
+  ]
+}
