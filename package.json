@@ -1,7 +1,7 @@
 {
   "name": "release-acceptance",
-  "version": "0.1.0",
-  "description": "An Agent Skill for risk-tiered release acceptance, signal escalation, and independent verification gates.",
+  "version": "0.1.1",
+  "description": "An Agent Skill for checking whether a release is ready, identifying missing test and rollback evidence and preparing an independent review.",
   "type": "module",
   "license": "Apache-2.0",
   "repository": {
@@ -19,7 +19,14 @@
     "release-engineering",
     "codex",
     "claude-code",
-    "cursor"
+    "cursor",
+    "aicg",
+    "release-readiness",
+    "risk-assessment",
+    "rollback",
+    "deployment",
+    "independent-review",
+    "quality-assurance"
   ],
   "engines": {
     "node": ">=22"
